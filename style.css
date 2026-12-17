@@ -17,3 +17,13 @@ h1 {
 h2 {
   color: #4b0822;
 }
+a {
+  color: #2f4a3a;
+}
+
+footer {
+  margin-top: 48px;
+  padding-top: 12px;
+  border-top: 1px solid #063125;
+  font-size: 14px;
+}
